@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+}
+
+.White{
+    background-color: white;
+    padding:30px;
+}
+.one{
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+} 
+
+.why{
+    background-color: white;
+    text-align: center;
+    
+}
+.White h1{
+    color: rgb(0, 47, 109);
+    font-size: 50px;
+    text-align: center;
+}
+.White h4{
+    color: rgb(134, 134, 134);
+    font-size: 20px;
+    text-align: center;
+}
+  
+
+

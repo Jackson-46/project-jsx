@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+}
+.dls{
+    background-color: white;
+    padding: 50px;
+
+}
+.two{
+    color: rgb(0, 47, 109);
+    text-align: center;
+}
+.three{
+    background-color: white;
+    text-align: center;
+    padding: 50px;
+    display: flex;
+    gap: 20px;
+    box-shadow: black;
+
+}

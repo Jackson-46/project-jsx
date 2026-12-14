@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+}
+.green{
+    background-color: rgb(37, 47, 92);
+}
+.me{
+    color: white;
+    padding: 50px;
+    display: flex;
+    gap: 290px;
+    font-size: 30px;
+}

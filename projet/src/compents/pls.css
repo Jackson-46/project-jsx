@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+}
+.pls{
+    background-color: blue;
+    color: white;
+    padding:30px;
+    display: flex;
+    gap: 300px;
+    
+}
+
